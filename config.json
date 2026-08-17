@@ -1,0 +1,18 @@
+{
+  "start_year": 2025,
+  "end_year": 2035,
+  "countries": ["all"],
+  "outlier_factor": 5.0,
+  "investment_per_job_target": 300000,
+  "stress_weights": {
+    "ice_decline": 0.40,
+    "ev_lag": 0.35,
+    "investment_gap": 0.25
+  },
+  "registrations_path": "testdata/registrations.csv",
+  "employment_path": "testdata/employment.csv",
+  "investment_path": "testdata/investment.csv",
+  "output_dir": "out",
+  "checkpoint_dir": "checkpoint",
+  "workers": 4
+}

@@ -1,0 +1,17 @@
+country,project_type,year,amount_eur,capacity_gwh
+Germany,battery,2025,2000000000,30
+Germany,battery,2027,1500000000,25
+Germany,parts,2026,400000000,0
+France,battery,2026,1200000000,20
+France,parts,2025,300000000,0
+Italy,battery,2028,800000000,15
+Italy,parts,2027,200000000,0
+Spain,battery,2029,600000000,10
+Spain,parts,2026,150000000,0
+Germany,battery,2030,1800000000,28
+France,parts,2028,250000000,0
+Italy,battery,2031,700000000,12
+Spain,battery,2032,500000000,8
+Germany,parts,2033,350000000,0
+France,battery,2033,1000000000,18
+Italy,parts,2030,180000000,0
